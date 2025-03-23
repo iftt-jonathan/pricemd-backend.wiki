@@ -92,8 +92,13 @@ None
   "insurance_name": "Medicare",
   "hospitals": [
     {
-      hospital_id: 66,
-      price: 55.00
+      "hospital_id": 66,
+      "price": 55.00,
+      "hospital_info": { 
+        "latitude": 40.30294700983545,
+        "longitude": -111.70807616049915,
+        "website": "https://web-ih-sc-prd-hdl-wus2.azurewebsites.net/locations/orem-community-hospital"
+      }
     }
   ],
   /* Statistics returned only when querying by id */
