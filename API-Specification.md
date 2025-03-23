@@ -95,8 +95,7 @@ None
       "hospital_id": 66,
       "price": 55.00,
       "hospital_info": { 
-        "latitude": 40.30294700983545,
-        "longitude": -111.70807616049915,
+        "address": "331 North 400 West, Orem, UT",
         "website": "https://web-ih-sc-prd-hdl-wus2.azurewebsites.net/locations/orem-community-hospital"
       }
     }
