@@ -74,7 +74,7 @@ If auth is needed, token should be passed in request headers when calling the ba
 ]
 ```
 
-## `/api/v1/procedure/{procedureId}/by-insurance/{insuranceId}`- GET
+## `/api/v1/procedure/{procedureName}/by-insurance/{insuranceId}`- GET
 
 [Back to top](#endpoints)
 
@@ -86,7 +86,6 @@ None
 
 ```jsx
 {
-  "procedure_id": 3,
   "procedure_name": "Tonsil Tumor Removal",
   "insurance_id": 4,
   "insurance_name": "Medicare",
